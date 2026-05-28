@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/photos/
+data/metadata/
+outputs/
+mnt/
+
+.DS_Store
+.vscode/
+.idea/
+AGENTS.md
+tests

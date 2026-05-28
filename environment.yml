@@ -1,0 +1,12 @@
+name: photo-track
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pillow
+  - pandas
+  - folium
+  - exiftool
+  - python-dateutil
+  - pytest
+
